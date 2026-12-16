@@ -1,0 +1,79 @@
+[
+  {
+    "arquivo": "jardim-buxinhos-bromelias.jpg",
+    "titulo": "Jardim frontal com buxinhos e bromélias",
+    "categoria": "jardins",
+    "largura": 1600,
+    "altura": 720
+  },
+  {
+    "arquivo": "entrada-escada-canteiros.jpg",
+    "titulo": "Entrada com escada e canteiros",
+    "categoria": "jardins",
+    "largura": 1280,
+    "altura": 576
+  },
+  {
+    "arquivo": "canteiro-flores-samambaias.jpg",
+    "titulo": "Canteiro com flores e samambaias",
+    "categoria": "jardins",
+    "largura": 576,
+    "altura": 896
+  },
+  {
+    "arquivo": "fachada-jardim-lateral.jpg",
+    "titulo": "Jardim na lateral da fachada",
+    "categoria": "jardins",
+    "largura": 1280,
+    "altura": 576
+  },
+  {
+    "arquivo": "canteiro-vasos-calcada.jpg",
+    "titulo": "Canteiro com forrações e vasos",
+    "categoria": "jardins",
+    "largura": 1280,
+    "altura": 576
+  },
+  {
+    "arquivo": "palmeiras-gramado-pedra.jpg",
+    "titulo": "Palmeiras, gramado e pedras",
+    "categoria": "jardins",
+    "largura": 720,
+    "altura": 1600
+  },
+  {
+    "arquivo": "canteiro-florido-gramado.jpg",
+    "titulo": "Canteiro florido e gramado",
+    "categoria": "jardins",
+    "largura": 576,
+    "altura": 1280
+  },
+  {
+    "arquivo": "jardim-garagem.jpg",
+    "titulo": "Jardim ao lado da garagem",
+    "categoria": "manutencao",
+    "largura": 1280,
+    "altura": 576
+  },
+  {
+    "arquivo": "cerca-viva-aparada-1.jpg",
+    "titulo": "Poda de cerca-viva",
+    "categoria": "manutencao",
+    "largura": 576,
+    "altura": 1280
+  },
+  {
+    "arquivo": "cerca-viva-aparada-2.jpg",
+    "titulo": "Cerca-viva aparada e gramado cortado",
+    "categoria": "manutencao",
+    "largura": 720,
+    "altura": 1600
+  },
+  {
+    "arquivo": "limpeza-canteiro.jpg",
+    "titulo": "Limpeza e poda de canteiro",
+    "categoria": "manutencao",
+    "largura": 576,
+    "altura": 768
+  }
+]
