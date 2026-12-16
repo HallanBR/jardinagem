@@ -68,5 +68,26 @@
     "categoria": "manutencao",
     "largura": 576,
     "altura": 768
+  },
+  {
+    "categoria": "jardins",
+    "altura": 1440,
+    "largura": 1080,
+    "arquivo": "canteiro-aspargos-pedras.jpg",
+    "titulo": "Canteiro com aspargos, pedras e flores"
+  },
+  {
+    "categoria": "jardins",
+    "altura": 4096,
+    "largura": 1844,
+    "arquivo": "jardim-palmeiras-bromelias.jpg",
+    "titulo": "Jardim com palmeiras, bromélias e gramado"
+  },
+  {
+    "categoria": "jardins",
+    "altura": 3280,
+    "largura": 2464,
+    "arquivo": "canteiro-iluminacao-jardim.jpg",
+    "titulo": "Canteiro com folhagens e iluminação decorativa"
   }
 ]
