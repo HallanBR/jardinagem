@@ -1,14 +1,14 @@
 [
   {
     "arquivo": "jardim-buxinhos-bromelias.jpg",
-    "titulo": "Jardim frontal com buxinhos e bromélias",
+    "titulo": "Manutenção periódica",
     "categoria": "jardins",
     "largura": 1600,
     "altura": 720
   },
   {
     "arquivo": "entrada-escada-canteiros.jpg",
-    "titulo": "Entrada com escada e canteiros",
+    "titulo": "Entrada refeita: troca de toda a grama, replantio das bromélias e plantio da oliveira. O espaço passou a receber manutenção periódica.",
     "categoria": "jardins",
     "largura": 1280,
     "altura": 576
@@ -36,14 +36,14 @@
   },
   {
     "arquivo": "palmeiras-gramado-pedra.jpg",
-    "titulo": "Palmeiras, gramado e pedras",
+    "titulo": "Manutenção periódica. A grama sofria com o excesso de sombra e ainda está em processo de recuperação.",
     "categoria": "jardins",
     "largura": 720,
     "altura": 1600
   },
   {
     "arquivo": "canteiro-florido-gramado.jpg",
-    "titulo": "Canteiro florido e gramado",
+    "titulo": "Canteiro florido com beijinhos na entrada da casa. Manutenção periódica.",
     "categoria": "jardins",
     "largura": 576,
     "altura": 1280
@@ -57,21 +57,14 @@
   },
   {
     "arquivo": "cerca-viva-aparada-1.jpg",
-    "titulo": "Poda de cerca-viva",
+    "titulo": "Poda de cerca-viva e grama em tratamento por falta de sol.",
     "categoria": "manutencao",
     "largura": 576,
     "altura": 1280
   },
   {
-    "arquivo": "cerca-viva-aparada-2.jpg",
-    "titulo": "Cerca-viva aparada e gramado cortado",
-    "categoria": "manutencao",
-    "largura": 720,
-    "altura": 1600
-  },
-  {
     "arquivo": "limpeza-canteiro.jpg",
-    "titulo": "Limpeza e poda de canteiro",
+    "titulo": "O canteiro estava infestado de ervas daninhas. Aproveitamos a manutenção periódica para fazer uma limpeza pesada.",
     "categoria": "manutencao",
     "largura": 576,
     "altura": 768
