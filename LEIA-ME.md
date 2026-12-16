@@ -1,24 +1,37 @@
-# Portfólio de jardinagem
+# Portfólio de jardinagem — Hallan Martins
 
-Site estático (HTML/CSS/JS, sem build). Funciona direto no GitHub Pages.
+Acesse o site publicado no GitHub Pages:
 
-## Publicar no GitHub Pages
-1. No GitHub, crie um repositório **público** chamado `jardinagem` (se usar outro nome, o link muda; veja abaixo).
-2. Envie todo o conteúdo desta pasta para a raiz do repositório (pelo site: *Add file → Upload files*).
-3. Em *Settings → Pages*: Source = **Deploy from a branch**, Branch = `main`, pasta `/ (root)`. Salve.
-4. Em ~1 minuto o site fica em `https://SEUUSUARIO.github.io/jardinagem/`.
+**[https://hallanbr.github.io/jardinagem/](https://hallanbr.github.io/jardinagem/)**
 
-## O QR Code nunca muda
-O QR só guarda o endereço do site, não o conteúdo. Pode trocar fotos, textos e layout à vontade: quem tem o cartão sempre vê a versão mais recente.
-O que **não pode mudar** é o endereço: não renomeie o repositório nem o usuário do GitHub.
-Se o endereço for diferente de `https://hallanbr.github.io/jardinagem/`, gere o QR de novo **antes de imprimir**:
-`python ferramentas/gerar_qrcode.py https://SEUUSUARIO.github.io/NOME-DO-REPO/`
-Opção mais robusta: comprar um domínio próprio (ex.: nomedovoce.com.br) e apontar para o GitHub Pages; assim o QR sobrevive mesmo se você trocar de hospedagem.
+O site apresenta trabalhos de jardinagem e paisagismo, com filtros por categoria e fotos ampliadas. É uma página estática em HTML, CSS e JavaScript, sem etapa de build.
 
-## Seus dados (nome, WhatsApp, Instagram)
-Edite `config.js`. Enquanto `whatsapp` estiver vazio, o botão fica escondido. Formato: `"5532999999999"`.
+## Contato pelo WhatsApp
 
-## Adicionar fotos
-- Fácil: `python ferramentas/adicionar_fotos.py PASTA_COM_FOTOS jardins` (ou `manutencao`), depois ajuste os títulos em `fotos.json`.
-- Manual: coloque a imagem em `fotos/` (até ~1600 px) e acrescente uma linha em `fotos.json`.
-Depois faça commit/upload; o site atualiza sozinho em ~1 minuto.
+O botão de contato abre uma conversa diretamente com Hallan pelo WhatsApp. O número é configurado em `config.js`, somente com código do país, DDD e número: `5531971099169`.
+
+## Atualizar informações de contato
+
+Edite `config.js`:
+
+- `nome`, `slogan` e `frase` controlam os textos principais.
+- `whatsapp` deve conter apenas números; deixe vazio para ocultar os botões.
+- `instagram` é opcional, sem o caractere `@`.
+
+## Adicionar ou editar fotos
+
+1. Coloque as imagens na pasta `fotos/` (recomendado até aproximadamente 1600 px).
+2. Edite `fotos.json`, adicionando ou alterando `arquivo`, `titulo` e `categoria` (`jardins` ou `manutencao`).
+3. Envie as alterações para a branch `main`. O Pages publica automaticamente.
+
+O script `ferramentas/adicionar_fotos.py` também pode ajudar a preparar novas imagens.
+
+## GitHub Pages e endereço do QR Code
+
+O site é publicado a partir da branch `main`, na pasta raiz (`/`). O endereço permanente é `https://hallanbr.github.io/jardinagem/`. Evite renomear o repositório ou a conta para manter o QR Code do cartão apontando para o site.
+
+O arquivo `qrcode-cartao.svg` contém o QR Code do cartão. Se o endereço do site mudar, gere outro antes de imprimir:
+
+```bash
+python ferramentas/gerar_qrcode.py https://SEUUSUARIO.github.io/NOME-DO-REPO/
+```
