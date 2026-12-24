@@ -89,5 +89,75 @@
     "largura": 2464,
     "arquivo": "canteiro-iluminacao-jardim.jpg",
     "titulo": "Dianela-variegata (Dianella sp.) com iluminação decorativa; a placa fotovoltaica precisa de limpeza"
+  },
+  {
+    "arquivo": "jardim-novo-01.jpg",
+    "titulo": "Canteiro de estrelícias após a limpeza das folhas",
+    "categoria": "manutencao",
+    "largura": 720,
+    "altura": 1600
+  },
+  {
+    "arquivo": "jardim-novo-02.jpg",
+    "titulo": "Manutenção do canteiro de estrelícias junto ao muro",
+    "categoria": "manutencao",
+    "largura": 720,
+    "altura": 1600
+  },
+  {
+    "arquivo": "jardim-novo-03.jpg",
+    "titulo": "Oliveira com decoração de estrelas, pedras e vasos de barro",
+    "categoria": "jardins",
+    "largura": 720,
+    "altura": 1600
+  },
+  {
+    "arquivo": "jardim-novo-04.jpg",
+    "titulo": "Jardim de entrada com oliveira, palmeiras, bromélias e caminho de pedras",
+    "categoria": "jardins",
+    "largura": 1600,
+    "altura": 720
+  },
+  {
+    "arquivo": "jardim-novo-05.jpg",
+    "titulo": "Limpeza de canteiro de estrelícias",
+    "categoria": "manutencao",
+    "largura": 720,
+    "altura": 1600
+  },
+  {
+    "arquivo": "jardim-novo-06.jpg",
+    "titulo": "Gramado com palmeiras e caminho de pisantes",
+    "categoria": "jardins",
+    "largura": 720,
+    "altura": 1600
+  },
+  {
+    "arquivo": "jardim-novo-07.jpg",
+    "titulo": "Canteiro de cicas e flores com iluminação de Natal",
+    "categoria": "jardins",
+    "largura": 1600,
+    "altura": 720
+  },
+  {
+    "arquivo": "jardim-novo-08.jpg",
+    "titulo": "Bromélias e folhagens na borda da piscina",
+    "categoria": "jardins",
+    "largura": 720,
+    "altura": 1600
+  },
+  {
+    "arquivo": "jardim-novo-09.jpg",
+    "titulo": "Corte de grama junto às palmeiras",
+    "categoria": "manutencao",
+    "largura": 1600,
+    "altura": 720
+  },
+  {
+    "arquivo": "jardim-novo-10.jpg",
+    "titulo": "Canteiros de folhagens e bromélias ao lado da piscina",
+    "categoria": "jardins",
+    "largura": 720,
+    "altura": 1600
   }
 ]
